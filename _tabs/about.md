@@ -4,10 +4,8 @@ icon: fas fa-info-circle
 order: 4
 ---
 
-I am Juan Gabriel Ruiz Fernández (Juanga Ruiz), an offensive security professional focused on penetration testing, red teaming, vulnerability research, exploit development, and software development.
+I am Juan Gabriel Ruiz Fernández (juanga333), an offensive security professional focused on pentesting, red team, vulnerability research and exploit development.
 
-My certifications include OSCE³, OSWE, OSED, OSEP, OSCP, CRTE, and CRTO.
-
-I also work as an Associate Professor, teaching Digital Forensics and Security Tool Development.
+My certifications include OSCE3, OSWE, OSED, OSEP, OSCP, CRTO, CRTE, and OSWP.
 
 You can find my public work on [GitHub](https://github.com/juanga333).
