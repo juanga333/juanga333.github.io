@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Research workflow</title>
+  <desc id="desc">Four connected boxes labeled Observe, Hypothesize, Test, and Document.</desc>
+  <rect width="1200" height="630" fill="#20252b"/>
+  <g fill="none" stroke="#9aa4af" stroke-width="4">
+    <path d="M300 315h100m200 0h100m200 0h100"/>
+  </g>
+  <g fill="#2f3740" stroke="#c2c9d0" stroke-width="3">
+    <rect x="70" y="235" width="230" height="160" rx="8"/>
+    <rect x="400" y="235" width="200" height="160" rx="8"/>
+    <rect x="700" y="235" width="200" height="160" rx="8"/>
+    <rect x="1000" y="235" width="160" height="160" rx="8"/>
+  </g>
+  <g fill="#f1f3f5" font-family="system-ui, sans-serif" font-size="34" text-anchor="middle">
+    <text x="185" y="327">Observe</text>
+    <text x="500" y="327">Hypothesize</text>
+    <text x="800" y="327">Test</text>
+    <text x="1080" y="327">Document</text>
+  </g>
+</svg>
